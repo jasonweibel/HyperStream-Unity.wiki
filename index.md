@@ -60,8 +60,8 @@
 
 </div>
 
-*   [Unity](Unity_15958999.md)
-    *   [Program Prerequisite Software](Program-Prerequisite-Software_32580802.md)
+*   [Unity](Unity_15958999.md|internal-ref)
+    *   [Program Prerequisite Software](Program-Prerequisite-Software_32580802.md|internal-ref)
         *   [Apply Security Updates and Patches](Apply-Security-Updates-and-Patches_34114036.md)
         *   [Create a GitHub Account](Create-a-GitHub-Account_32580799.md)
         *   [Create Unity Account and Install Software](Create-Unity-Account-and-Install-Software_32580841.md)

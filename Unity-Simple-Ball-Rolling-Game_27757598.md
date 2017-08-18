@@ -6,9 +6,9 @@
 
 <div id="breadcrumb-section">
 
-1.  <span>[Hyperstream](index.md)</span>
-2.  <span>[Unity](Unity_15958999.md)</span>
-3.  <span>[Unity Lessons](Unity-Lessons_32580873.md)</span>
+1.  <span>[Hyperstream](index)</span>
+2.  <span>[Unity](Unity_15958999)</span>
+3.  <span>[Unity Lessons](Unity-Lessons_32580873)</span>
 
 </div>
 
@@ -28,10 +28,10 @@ These lessons are a simplified version of the [Roll-a-ball tutorial](https://un
 
 # Lessons 
 
-*   [Unity Simple Ball Rolling Game: Lesson 1 - Setup Sphere and Terrain](27756143.md)
-*   [Unity Simple Ball Rolling Game: Lesson 2 - Setup Camera](27757620.md)
-*   [Unity Simple Ball Rolling Game: Lesson 3 - Add Detail to Terrain](27761831.md)
-*   [Unity Simple Ball Rolling Game: Lesson 3 - Adding Terrain Textures](32576665.md)
+*   [Unity Simple Ball Rolling Game: Lesson 1 - Setup Sphere and Terrain](27756143)
+*   [Unity Simple Ball Rolling Game: Lesson 2 - Setup Camera](27757620)
+*   [Unity Simple Ball Rolling Game: Lesson 3 - Add Detail to Terrain](27761831)
+*   [Unity Simple Ball Rolling Game: Lesson 3 - Adding Terrain Textures](32576665)
 
 </div>
 

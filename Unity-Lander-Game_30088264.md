@@ -6,9 +6,9 @@
 
 <div id="breadcrumb-section">
 
-1.  <span>[Hyperstream](index.md)</span>
-2.  <span>[Unity](Unity_15958999.md)</span>
-3.  <span>[Unity Lessons](Unity-Lessons_32580873.md)</span>
+1.  <span>[Hyperstream](index)</span>
+2.  <span>[Unity](Unity_15958999)</span>
+3.  <span>[Unity Lessons](Unity-Lessons_32580873)</span>
 
 </div>
 
@@ -28,9 +28,9 @@ Playground Project - [https://blogs.unity3d.com/2016/09/20/teaching-unity-to-no
 
 Source Code - [https://github.com/jasonweibel/HyperStream-Unity](https://github.com/jasonweibel/HyperStream-Unity)
 
-*   [Unity Lander Lesson 1 - Setup Scene](Unity-Lander-Lesson-1---Setup-Scene_30088270.md)
-*   [Unity Lander Lesson 2 - Setup Player Movements](Unity-Lander-Lesson-2---Setup-Player-Movements_30088273.md)
-*   [Unity Lander Lesson 3 - Add Destroy Action Scripts](Unity-Lander-Lesson-3---Add-Destroy-Action-Scripts_30088282.md)
+*   [Unity Lander Lesson 1 - Setup Scene](Unity-Lander-Lesson-1---Setup-Scene_30088270)
+*   [Unity Lander Lesson 2 - Setup Player Movements](Unity-Lander-Lesson-2---Setup-Player-Movements_30088273)
+*   [Unity Lander Lesson 3 - Add Destroy Action Scripts](Unity-Lander-Lesson-3---Add-Destroy-Action-Scripts_30088282)
 
 </div>
 

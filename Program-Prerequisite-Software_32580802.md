@@ -6,8 +6,8 @@
 
 <div id="breadcrumb-section">
 
-1.  <span>[Hyperstream](index.md)</span>
-2.  <span>[Unity](Unity_15958999.md)</span>
+1.  <span>[Hyperstream](index)</span>
+2.  <span>[Unity](Unity_15958999)</span>
 
 </div>
 
@@ -21,12 +21,12 @@
 
 <div id="main-content" class="wiki-content group">
 
-*   [Apply Security Updates and Patches](Apply-Security-Updates-and-Patches_34114036.md)
-*   [Create a GitHub Account](Create-a-GitHub-Account_32580799.md)
-*   [Create Unity Account and Install Software](Create-Unity-Account-and-Install-Software_32580841.md)
-*   [Installing GitHub Desktop Application](Installing-GitHub-Desktop-Application_32580279.md)
-*   [Unity Install Notes](Unity-Install-Notes_32579355.md)
-*   [Visual Studio Community Edition Install Notes](Visual-Studio-Community-Edition-Install-Notes_32580855.md)
+*   [Apply Security Updates and Patches](Apply-Security-Updates-and-Patches_34114036)
+*   [Create a GitHub Account](Create-a-GitHub-Account_32580799)
+*   [Create Unity Account and Install Software](Create-Unity-Account-and-Install-Software_32580841)
+*   [Installing GitHub Desktop Application](Installing-GitHub-Desktop-Application_32580279)
+*   [Unity Install Notes](Unity-Install-Notes_32579355)
+*   [Visual Studio Community Edition Install Notes](Visual-Studio-Community-Edition-Install-Notes_32580855)
 
 </div>
 

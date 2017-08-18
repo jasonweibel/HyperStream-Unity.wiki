@@ -1,25 +1,4 @@
-<div id="page">
-
-<div id="main" class="aui-page-panel">
-
-<div id="main-header">
-
-<div id="breadcrumb-section">
-
-1.  <span>[Hyperstream](index)</span>
-2.  <span>[Unity](Unity_15958999)</span>
-
-</div>
-
-# <span id="title-text">Hyperstream : Unity Curriculum</span>
-
-</div>
-
-<div id="content" class="view">
-
-<div class="page-metadata">Created by <span class="author">Weibel, Jason</span>, last modified on Aug 17, 2017</div>
-
-<div id="main-content" class="wiki-content group">
+# Hyperstream : Unity Curriculum
 
 This Unity Curriculum is designed to help you provide a year full of educational fun for HyperStream IT Club participants.  Lessons were designed for young middle school students and may need modified to account for age and skill level of your club.
 
@@ -44,284 +23,30 @@ Source Code Repository - [https://github.com/jasonweibel/HyperStream-Unity](htt
 
 Git Basics - [https://www.atlassian.com/git](https://www.atlassian.com/git)
 
-# Curriculum
 
-<div class="table-wrap">
 
-<table class="wrapped relative-table confluenceTable" style="width: 100.0%;"><colgroup><col style="width: 7.68322%;"><col style="width: 8.98345%;"><col style="width: 83.3333%;"></colgroup>
-
-<tbody>
-
-<tr>
-
-<th class="confluenceTh">Month</th>
-
-<th class="confluenceTh">Session</th>
-
-<th class="confluenceTh">Content</th>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">September</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-<td class="confluenceTd">[Roll-a-ball Game - Lesson 1](Unity-Roll-a-ball-Game---Lesson-1---Moving-the-Player_31490292)</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">2</td>
-
-<td colspan="1" class="confluenceTd">[Roll-a-ball Game - Lesson 2](Unity-Roll-a-ball-Game---Lesson-2---Creating-Collectable-Objects_31490315)</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">3</td>
-
-<td class="confluenceTd">[Roll-a-ball Game - Lesson 3](Unity-Roll-a-ball-Game---Lesson-3---Collecting-the-Pick-Up-Objects_31490320)</td>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">October</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-<td class="confluenceTd">[Roll-a-ball Game - Lesson 4](Unity-Roll-a-ball-Game---Lesson-4---Displaying-the-Score-and-Text_31490331)</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">2</td>
-
-<td colspan="1" class="confluenceTd">[Lander Game - Lesson 1](Unity-Lander-Lesson-1---Setup-Scene_30088270)</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">3</td>
-
-<td class="confluenceTd">[Lander Game - Lesson 2](Unity-Lander-Lesson-2---Setup-Player-Movements_30088273)</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">4</td>
-
-<td class="confluenceTd">
-
-[Lander Game - Lesson 3](Unity-Lander-Lesson-3---Add-Destroy-Action-Scripts_30088282)
-
-</td>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">November</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-<td class="confluenceTd">
-
-[Space Shooter Game - Lesson 1](Unity-Space-Shooter---Lesson-1---Set-Background-and-Moving-of-the-Player_31490474)
-
-</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">2</td>
-
-<td class="confluenceTd">
-
-[Space Shooter Game - Lesson 2](Unity-Space-Shooter---Lesson-2---Shooting-shots_31490481)
-
-</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">3</td>
-
-<td class="confluenceTd">[Space Shooter Game - Lesson 3](Unity-Space-Shooter---Lesson-3---Spawning-Waves_31490488)</td>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">December</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">2</td>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">January</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-<td class="confluenceTd">
-
-[Unity Tanks Game - Lesson 1 - Add Tank Movement](Unity-Tanks-Game---Lesson-1---Add-Tank-Movement_32581272)
-
-</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">2</td>
-
-<td class="confluenceTd">
-
-[Unity Tanks Game - Lesson 2 - Add Shell Creation and Firing](Unity-Tanks-Game---Lesson-2---Add-Shell-Creation-and-Firing_32581255)
-
-</td>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">February</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-<td class="confluenceTd">
-
-[Unity Tanks Game - Lesson 3 - Add Tank Health](Unity-Tanks-Game---Lesson-3---Add-Tank-Health_32581232)
-
-</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">2</td>
-
-<td class="confluenceTd">[Unity Tanks Game - Lesson 4 - Add Audio Mixing](Unity-Tanks-Game---Lesson--4---Add-Audio-Mixing_32581202)</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">3</td>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">March</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">2</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">3</td>
-
-</tr>
-
-<tr>
-
-<th colspan="3" class="confluenceTh">April</th>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">1</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">2</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">3</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="footer" role="contentinfo">
-
-<section class="footer-body">
-
-Document generated by Confluence on Aug 18, 2017 09:14
-
-<div id="footer-logo">[Atlassian](http://www.atlassian.com/)</div>
-
-</section>
-
-</div>
-
-</div>
+Month | Session | Content
+------------ | -------------| -------------
+September | 1 | [Roll-a-ball Game - Lesson 1](Unity-Roll-a-ball-Game---Lesson-1---Moving-the-Player_31490292)
+September | 2 | [Roll-a-ball Game - Lesson 2](Unity-Roll-a-ball-Game---Lesson-2---Creating-Collectable-Objects_31490315)
+September | 3 | [Roll-a-ball Game - Lesson 3](Unity-Roll-a-ball-Game---Lesson-3---Collecting-the-Pick-Up-Objects_31490320)
+October | 1 | [Roll-a-ball Game - Lesson 4](Unity-Roll-a-ball-Game---Lesson-4---Displaying-the-Score-and-Text_31490331)
+October | 2 | [Lander Game - Lesson 1](Unity-Lander-Lesson-1---Setup-Scene_30088270)
+October | 3 | [Lander Game - Lesson 2](Unity-Lander-Lesson-2---Setup-Player-Movements_30088273)
+October | 4 | [Lander Game - Lesson 3](Unity-Lander-Lesson-3---Add-Destroy-Action-Scripts_30088282)
+November | 1 | [Space Shooter Game - Lesson 1](Unity-Space-Shooter---Lesson-1---Set-Background-and-Moving-of-the-Player_31490474)
+November | 2 | [Space Shooter Game - Lesson 2](Unity-Space-Shooter---Lesson-2---Shooting-shots_31490481)
+November | 3 | [Space Shooter Game - Lesson 3](Unity-Space-Shooter---Lesson-3---Spawning-Waves_31490488)
+December | 1 | 
+December | 2 | 
+January | 1 | [Unity Tanks Game - Lesson 1 - Add Tank Movement](Unity-Tanks-Game---Lesson-1---Add-Tank-Movement_32581272)
+January | 2 | [Unity Tanks Game - Lesson 2 - Add Shell Creation and Firing](Unity-Tanks-Game---Lesson-2---Add-Shell-Creation-and-Firing_32581255)
+February | 1 | [Unity Tanks Game - Lesson 3 - Add Tank Health](Unity-Tanks-Game---Lesson-3---Add-Tank-Health_32581232)
+February | 2 | [Unity Tanks Game - Lesson 4 - Add Audio Mixing](Unity-Tanks-Game---Lesson--4---Add-Audio-Mixing_32581202)
+February | 3 | 
+March | 1 | 
+March | 2 | 
+March | 3 | 
+April | 1 | 
+April | 2 | 
+April | 3 | 

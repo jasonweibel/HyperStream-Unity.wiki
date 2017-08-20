@@ -23,7 +23,7 @@
     *   [Unity Simple Ball Rolling Game](Unity-Simple-Ball-Rolling-Game)
         *   [Unity Simple Ball Rolling Game: Lesson 1 - Setup Sphere and Terrain](27756143)
         *   [Unity Simple Ball Rolling Game: Lesson 2 - Setup Camera](UnitySimpleBallRollingGame-Lesson2-SetupCamera)
-        *   [Unity Simple Ball Rolling Game: Lesson 3 - Add Detail to Terrain](Unity SimpleBallRollingGame-Lesson3-AddDetailToTerrain)
+        *   [Unity Simple Ball Rolling Game: Lesson 3 - Add Detail to Terrain](Unity-SimpleBallRollingGame-Lesson3-AddDetailToTerrain)
         *   [Unity Simple Ball Rolling Game: Lesson 3 - Adding Terrain Textures](32576665)
     *   [Unity Space Shooter Game](Unity-Space-Shooter-Game)
         *   [Unity Space Shooter - Lesson 1 - Set Background and Moving of the Player](Unity-Space-Shooter---Lesson-1---Set-Background-and-Moving-of-the-Player)

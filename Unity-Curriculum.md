@@ -27,22 +27,22 @@ Git Basics - [https://www.atlassian.com/git](https://www.atlassian.com/git)
 
 Month | Session | Content
 ------------ | -------------| -------------
-September | 1 | [Roll-a-ball Game - Lesson 1](Unity-Roll-a-ball-Game---Lesson-1---Moving-the-Player_31490292)
-September | 2 | [Roll-a-ball Game - Lesson 2](Unity-Roll-a-ball-Game---Lesson-2---Creating-Collectable-Objects_31490315)
-September | 3 | [Roll-a-ball Game - Lesson 3](Unity-Roll-a-ball-Game---Lesson-3---Collecting-the-Pick-Up-Objects_31490320)
-October | 1 | [Roll-a-ball Game - Lesson 4](Unity-Roll-a-ball-Game---Lesson-4---Displaying-the-Score-and-Text_31490331)
-October | 2 | [Lander Game - Lesson 1](Unity-Lander-Lesson-1---Setup-Scene_30088270)
-October | 3 | [Lander Game - Lesson 2](Unity-Lander-Lesson-2---Setup-Player-Movements_30088273)
-October | 4 | [Lander Game - Lesson 3](Unity-Lander-Lesson-3---Add-Destroy-Action-Scripts_30088282)
-November | 1 | [Space Shooter Game - Lesson 1](Unity-Space-Shooter---Lesson-1---Set-Background-and-Moving-of-the-Player_31490474)
-November | 2 | [Space Shooter Game - Lesson 2](Unity-Space-Shooter---Lesson-2---Shooting-shots_31490481)
-November | 3 | [Space Shooter Game - Lesson 3](Unity-Space-Shooter---Lesson-3---Spawning-Waves_31490488)
+September | 1 | [Roll-a-ball Game - Lesson 1](Unity-Roll-a-ball-Game---Lesson-1---Moving-the-Player)
+September | 2 | [Roll-a-ball Game - Lesson 2](Unity-Roll-a-ball-Game---Lesson-2---Creating-Collectable-Objects)
+September | 3 | [Roll-a-ball Game - Lesson 3](Unity-Roll-a-ball-Game---Lesson-3---Collecting-the-Pick-Up-Objects)
+October | 1 | [Roll-a-ball Game - Lesson 4](Unity-Roll-a-ball-Game---Lesson-4---Displaying-the-Score-and-Text)
+October | 2 | [Lander Game - Lesson 1](Unity-Lander-Lesson-1---Setup-Scene)
+October | 3 | [Lander Game - Lesson 2](Unity-Lander-Lesson-2---Setup-Player-Movements)
+October | 4 | [Lander Game - Lesson 3](Unity-Lander-Lesson-3---Add-Destroy-Action-Scripts)
+November | 1 | [Space Shooter Game - Lesson 1](Unity-Space-Shooter---Lesson-1---Set-Background-and-Moving-of-the-Player)
+November | 2 | [Space Shooter Game - Lesson 2](Unity-Space-Shooter---Lesson-2---Shooting-shots)
+November | 3 | [Space Shooter Game - Lesson 3](Unity-Space-Shooter---Lesson-3---Spawning-Waves)
 December | 1 | 
 December | 2 | 
-January | 1 | [Unity Tanks Game - Lesson 1 - Add Tank Movement](Unity-Tanks-Game---Lesson-1---Add-Tank-Movement_32581272)
-January | 2 | [Unity Tanks Game - Lesson 2 - Add Shell Creation and Firing](Unity-Tanks-Game---Lesson-2---Add-Shell-Creation-and-Firing_32581255)
-February | 1 | [Unity Tanks Game - Lesson 3 - Add Tank Health](Unity-Tanks-Game---Lesson-3---Add-Tank-Health_32581232)
-February | 2 | [Unity Tanks Game - Lesson 4 - Add Audio Mixing](Unity-Tanks-Game---Lesson--4---Add-Audio-Mixing_32581202)
+January | 1 | [Unity Tanks Game - Lesson 1 - Add Tank Movement](Unity-Tanks-Game---Lesson-1---Add-Tank-Movement)
+January | 2 | [Unity Tanks Game - Lesson 2 - Add Shell Creation and Firing](Unity-Tanks-Game---Lesson-2---Add-Shell-Creation-and-Firing)
+February | 1 | [Unity Tanks Game - Lesson 3 - Add Tank Health](Unity-Tanks-Game---Lesson-3---Add-Tank-Health)
+February | 2 | [Unity Tanks Game - Lesson 4 - Add Audio Mixing](Unity-Tanks-Game---Lesson--4---Add-Audio-Mixing)
 February | 3 | 
 March | 1 | 
 March | 2 | 

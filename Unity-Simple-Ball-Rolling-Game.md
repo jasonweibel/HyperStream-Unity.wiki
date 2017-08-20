@@ -8,6 +8,6 @@ These lessons are a simplified version of the [Roll-a-ball tutorial](https://un
 # Lessons 
 
 *   [Unity Simple Ball Rolling Game: Lesson 1 - Setup Sphere and Terrain](27756143)
-*   [Unity Simple Ball Rolling Game: Lesson 2 - Setup Camera](27757620)
-*   [Unity Simple Ball Rolling Game: Lesson 3 - Add Detail to Terrain](27761831)
+*   [Unity Simple Ball Rolling Game: Lesson 2 - Setup Camera](UnitySimpleBallRollingGame-Lesson2-SetupCamera)
+*   [Unity Simple Ball Rolling Game: Lesson 3 - Add Detail to Terrain](Unity SimpleBallRollingGame-Lesson3-AddDetailToTerrain)
 *   [Unity Simple Ball Rolling Game: Lesson 3 - Adding Terrain Textures](32576665)

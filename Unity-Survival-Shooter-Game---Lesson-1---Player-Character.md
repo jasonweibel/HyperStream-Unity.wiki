@@ -26,7 +26,9 @@
 
 9.  Set speed to 6  
 
-    ![](attachments/34115179/34115176.png) 
+    ![](attachments/34115179/34115176.png)
+
+10.
     ![](attachments/34115179/34115177.png)
 
 11.

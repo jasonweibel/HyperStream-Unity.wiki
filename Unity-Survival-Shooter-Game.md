@@ -10,11 +10,11 @@ Survival Shooter - [https://unity3d.com/learn/tutorials/projects/survival-shoote
 
 Source Code - [https://github.com/jasonweibel/HyperStream-Unity](https://github.com/jasonweibel/HyperStream-Unity)
 
-*   [Unity Survival Shooter Game - Lesson 1 - Player Character](Unity-Survival-Shooter-Game---Lesson-1---Player-Character_34115179)
-*   [Unity Survival Shooter Game - Lesson 2 - Camera Setup](Unity-Survival-Shooter-Game---Lesson-2---Camera-Setup_34115185)
-*   [Unity Survival Shooter Game - Lesson 3 - Spawning Enemies](Unity-Survival-Shooter-Game---Lesson-3---Spawning-Enemies_34115200)
+*   [Unity Survival Shooter Game - Lesson 1 - Player Character](Unity-Survival-Shooter-Game---Lesson-1---Player-Character)
+*   [Unity Survival Shooter Game - Lesson 2 - Camera Setup](Unity-Survival-Shooter-Game---Lesson-2---Camera-Setup)
+*   [Unity Survival Shooter Game - Lesson 3 - Spawning Enemies](Unity-Survival-Shooter-Game---Lesson-3---Spawning-Enemies)
 *   [Unity Survival Shooter Game - Lesson 4 - Player Health](Unity-Survival-Shooter-Game---Lesson-4---Player-Health_34115211)
-*   [Unity Survival Shooter Game - Lesson 5 - Scoring Points and Game Over](34115220)
+*   [Unity Survival Shooter Game - Lesson 5 - Scoring Points and Game Over](Unity-Survival-Shooter-Game---Lesson-5---Scoring-Points-and-Game-Over)
 
 
 

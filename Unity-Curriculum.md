@@ -43,10 +43,11 @@ January | 1 | [Unity Tanks Game - Lesson 1 - Add Tank Movement](Unity-Tanks-Game
 January | 2 | [Unity Tanks Game - Lesson 2 - Add Shell Creation and Firing](Unity-Tanks-Game---Lesson-2---Add-Shell-Creation-and-Firing)
 February | 1 | [Unity Tanks Game - Lesson 3 - Add Tank Health](Unity-Tanks-Game---Lesson-3---Add-Tank-Health)
 February | 2 | [Unity Tanks Game - Lesson 4 - Add Audio Mixing](Unity-Tanks-Game---Lesson--4---Add-Audio-Mixing)
-February | 3 | 
-March | 1 | 
-March | 2 | 
-March | 3 | 
-April | 1 | 
+February | 3 | [Unity Survival Shooter Game - Lesson-1 - Player Character](Unity-Survival-Shooter-Game---Lesson-1---Player-Character)
+March | 1 | [Unity Survival Shooter Game - Lesson 2 - Camera Setup](Unity-Survival-Shooter-Game---Lesson-2---Camera-Setup)
+March | 2 | [Unity Survival Shooter Game - Lesson 3 - Spawning Enemies](Unity-Survival-Shooter-Game---Lesson-3---Spawning-Enemies)
+March | 3 | [Unity Survival Shooter Game - Lesson 4 - Player Health](Unity-Survival-Shooter-Game---Lesson-4---Player-Health)
+April | 1 | [Unity Survival Shooter Game - Lesson 5 - Scoring Points and Game Over](Unity-Survival-Shooter-Game---Lesson-5---Scoring-Points-and-Game-Over)
 April | 2 | 
 April | 3 | 
+

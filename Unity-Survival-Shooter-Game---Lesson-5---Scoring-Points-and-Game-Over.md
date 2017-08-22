@@ -1,8 +1,5 @@
 
-    
-    1.  [Hyperstream](index)
-    2.  [Unity Survival Shooter Game](Unity-Survival-Shooter-Game_34115163)
-    
+
     # Hyperstream : Unity Survival Shooter Game - Lesson 5 - Scoring Points and Game Over
     
     

@@ -31,7 +31,7 @@
 10.  Add Player Shooting script to the GunBarrelEnd game object
     ![](attachments/34115179/34115177.png)
 
-11.  
+11.  Set Player Shooting script properties:
 * Set Damage Per Shot to 20 
 * Time Between Bullets to 0.12
 * Range to 100

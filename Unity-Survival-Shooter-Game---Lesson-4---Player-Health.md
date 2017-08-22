@@ -1,8 +1,4 @@
-
-
 # Hyperstream : Unity Survival Shooter Game - Lesson 4 - Player Health
-
-
 
 
 1.  Open PlayerHealth script in Visual Studio

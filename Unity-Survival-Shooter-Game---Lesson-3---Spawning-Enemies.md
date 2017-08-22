@@ -1,8 +1,4 @@
-
-
 # Hyperstream : Unity Survival Shooter Game - Lesson 3 - Spawning Enemies
-
-
 
 
 1.  Open EnemyManager script in Visual Studio
@@ -51,13 +47,6 @@
 
     
 10.    
-    
-
-
-
-
-
-
 
 ## Attachments:
 

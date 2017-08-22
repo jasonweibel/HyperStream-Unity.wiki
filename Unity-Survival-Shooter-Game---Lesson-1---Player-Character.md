@@ -26,9 +26,9 @@
 
 9.  Set speed to 6  
 
-10.  ![](attachments/34115179/34115176.png)  
+![](attachments/34115179/34115176.png)  
 
-11.  Add Player Shooting script to the GunBarrelEnd game object.  
+11.  Add Player Shooting script to the GunBarrelEnd game object 
 
     ![](attachments/34115179/34115177.png)  
 

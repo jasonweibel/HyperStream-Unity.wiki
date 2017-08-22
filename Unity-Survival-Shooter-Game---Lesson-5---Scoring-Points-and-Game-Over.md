@@ -33,7 +33,7 @@ Scoring points - [https://unity3d.com/learn/tutorials/projects/survival-shooter-
     ![](attachments/34115220/34115218.png)  
 
 9.  Open GameOverManager.cs file in Visual Studio
-10.  Uncomment player health if statement.  
+10. Uncomment player health if statement.  
 
     ![](attachments/34115220/34115219.png)  
 

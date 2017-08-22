@@ -13,7 +13,7 @@ Source Code - [https://github.com/jasonweibel/HyperStream-Unity](https://github
 *   [Unity Survival Shooter Game - Lesson 1 - Player Character](Unity-Survival-Shooter-Game---Lesson-1---Player-Character)
 *   [Unity Survival Shooter Game - Lesson 2 - Camera Setup](Unity-Survival-Shooter-Game---Lesson-2---Camera-Setup)
 *   [Unity Survival Shooter Game - Lesson 3 - Spawning Enemies](Unity-Survival-Shooter-Game---Lesson-3---Spawning-Enemies)
-*   [Unity Survival Shooter Game - Lesson 4 - Player Health](Unity-Survival-Shooter-Game---Lesson-4---Player-Health_34115211)
+*   [Unity Survival Shooter Game - Lesson 4 - Player Health](Unity-Survival-Shooter-Game---Lesson-4---Player-Health)
 *   [Unity Survival Shooter Game - Lesson 5 - Scoring Points and Game Over](Unity-Survival-Shooter-Game---Lesson-5---Scoring-Points-and-Game-Over)
 
 

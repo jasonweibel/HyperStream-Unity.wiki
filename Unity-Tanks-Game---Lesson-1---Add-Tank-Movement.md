@@ -15,10 +15,6 @@
 
     ![](attachments/32581272/32581267.png)  
 
-5.  Uncomment movement.enabled = false in disable control method, line 56.  
-
-    ![](attachments/32581272/32581271.png)  
-
 # Update TankManager.cs File
 
 1.  Open TankManager script in Visual Studio
@@ -26,7 +22,11 @@
 
     ![](attachments/32581272/32581268.png)  
 
-3.  uncomment movement.enbled in enable controller method, line 66.  
+3.  Uncomment movement.enabled = false in disable control method, line 56.  
+
+    ![](attachments/32581272/32581271.png)  
+
+4.  uncomment movement.enbled in enable controller method, line 66.  
 
     ![](attachments/32581272/32581269.png)  
 

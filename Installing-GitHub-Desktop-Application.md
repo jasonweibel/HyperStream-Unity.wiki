@@ -1,7 +1,7 @@
 
 # Hyperstream : Installing GitHub Desktop Application
 
-<div class="page-metadata">Created by <span class="author">Weibel, Jason on Aug 10, 2017
+Weibel, Jason on Aug 10, 2017
 
 1.  Download app from [https://desktop.github.com/](https://desktop.github.com/)
 2.  ![](attachments/32580279/32580264.png)

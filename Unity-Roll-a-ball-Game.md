@@ -8,6 +8,8 @@ Roll-a-ball - [https://unity3d.com/learn/tutorials/projects/roll-ball-tutorial]
 
 Source Code - [https://github.com/jasonweibel/HyperStream-Unity](https://github.com/jasonweibel/HyperStream-Unity)
 
+## Lessons:
+
 *   [Unity Roll-a-ball Game - Lesson 1 - Moving the Player](Unity-Roll-a-ball-Game---Lesson-1---Moving-the-Player)
 *   [Unity Roll-a-ball Game - Lesson 2 - Creating Collectable Objects](Unity-Roll-a-ball-Game---Lesson-2---Creating-Collectable-Objects)
 *   [Unity Roll-a-ball Game - Lesson 3 - Collecting the Pick Up Objects](Unity-Roll-a-ball-Game---Lesson-3---Collecting-the-Pick-Up-Objects)

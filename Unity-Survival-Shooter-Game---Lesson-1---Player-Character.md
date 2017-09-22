@@ -26,13 +26,16 @@
 
 9.  Set speed to 6  
 
-10.  ![](attachments/34115179/34115176.png)  
+    ![](attachments/34115179/34115176.png)
 
-11.  Add Player Shooting script to the GunBarrelEnd game object.  
+10.  Add Player Shooting script to the GunBarrelEnd game object
+    ![](attachments/34115179/34115177.png)
 
-    ![](attachments/34115179/34115177.png)  
-
-12.  Set Damage Per Shot = 20, Time Between Bullets = 0.12, Range = 100, Face Light = FaceLight light  
+11.  Set Player Shooting script properties:
+* Set Damage Per Shot to 20 
+* Time Between Bullets to 0.12
+* Range to 100
+* Face Light to FaceLight light
 
     ![](attachments/34115179/34115178.png)  
 
@@ -46,6 +49,3 @@
 ![](images/icons/bullet_blue.gif) [image2017-8-21_16-22-51.png](attachments/34115179/34115176.png) (image/png)  
 ![](images/icons/bullet_blue.gif) [image2017-8-21_16-23-6.png](attachments/34115179/34115177.png) (image/png)  
 ![](images/icons/bullet_blue.gif) [image2017-8-21_16-23-24.png](attachments/34115179/34115178.png) (image/png)  
-
-    
-
